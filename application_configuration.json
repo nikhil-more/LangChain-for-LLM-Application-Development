@@ -1,0 +1,50 @@
+{
+    "tracking_details": {
+        "websites": [
+            {
+                "name": "youtube.com",
+                "limit_enabled": true,
+                "hourly_limit": 600,
+                "daily_limit": 5400
+            },
+            {
+                "name": "instagram.com",
+                "limit_enabled": true,
+                "hourly_limit": 0,
+                "daily_limit": 0
+            },
+            {
+                "name": "linkedin.com",
+                "limit_enabled": true,
+                "hourly_limit": 300,
+                "daily_limit": 1200
+            },
+            {
+                "name": "coursera.org",
+                "limit_enabled": true,
+                "hourly_limit": 900,
+                "daily_limit": 7200
+            },
+            {
+                "name": "chatgpt.com",
+                "limit_enabled": true,
+                "hourly_limit": -1,
+                "daily_limit": 3600
+            }
+        ],
+        "applications": [
+            {
+                "name": "brave",
+                "limit_enabled": true,
+                "hourly_limit": -1,
+                "daily_limit": -1
+            },
+            {
+                "name": "terminal",
+                "limit_enabled": true,
+                "hourly_limit": -1,
+                "daily_limit": -1
+            }
+        ]
+    }
+}

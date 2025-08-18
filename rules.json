@@ -1,0 +1,4 @@
+{
+  "whitelist": ["openai.com", "wikipedia.org"],
+  "blocklist": ["facebook.com", "instagram.com", "reddit.com"]
+}
